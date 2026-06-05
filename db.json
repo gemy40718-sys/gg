@@ -1,0 +1,81 @@
+{
+    "users": {
+        "AFROTO": {
+            "password": "350aa709bca25fbf262a9c83fb31142b56fe8fc584efe325a6e16db419fe85a1",
+            "is_admin": true,
+            "created_at": "2026-06-01 21:05:20.939359",
+            "max_servers": 999999,
+            "expiry_days": 3650,
+            "last_login": "2026-06-01 21:06:50.796085",
+            "telegram_id": null,
+            "api_key": null,
+            "storage_limit": 10240,
+            "plan": "admin"
+        },
+        "AASS": {
+            "password": "b3518f95a3f0255e76e0d36d5ade979c988cd907e7c52195a0c474397d15702b",
+            "is_admin": false,
+            "created_at": "2026-06-01 21:07:49.421532",
+            "max_servers": 2,
+            "expiry_days": 365,
+            "last_login": "2026-06-01 21:42:16.015388",
+            "telegram_id": null,
+            "api_key": "oi9IjmJMGV_KK81aKoG_8RXKvxnMjnofqj6RhaK21Jw",
+            "storage_limit": 512000,
+            "plan": "free"
+        }
+    },
+    "servers": {
+        "AASS_aass_1780339343": {
+            "name": "aass",
+            "owner": "AASS",
+            "path": "D:\\موقع هوست\\AFROTO\\USERS\\AASS\\SERVERS\\AASS_aass_1780339343",
+            "type": "Python",
+            "status": "Running",
+            "created_at": "2026-06-01 21:42:23.135997",
+            "startup_file": "main.py",
+            "pid": 588,
+            "port": 8100,
+            "plan": "free",
+            "storage_limit": 512000,
+            "ram_limit": 256,
+            "cpu_limit": 0.5,
+            "start_time": 1780340485.4422715
+        }
+    },
+    "logs": [],
+    "plans": {
+        "free": {
+            "name": "🎁 مجاني",
+            "storage": 512000,
+            "ram": 256,
+            "cpu": 0.5,
+            "max_servers": 2,
+            "price": 0
+        },
+        "4gb": {
+            "name": "💎 4 جيجا",
+            "storage": 4096000,
+            "ram": 1024,
+            "cpu": 1,
+            "max_servers": 5,
+            "price": 5
+        },
+        "10gb": {
+            "name": "💎 10 جيجا",
+            "storage": 10240000,
+            "ram": 2048,
+            "cpu": 2,
+            "max_servers": 10,
+            "price": 10
+        },
+        "40gb": {
+            "name": "💎 40 جيجا",
+            "storage": 40960000,
+            "ram": 4096,
+            "cpu": 4,
+            "max_servers": 20,
+            "price": 25
+        }
+    }
+}
